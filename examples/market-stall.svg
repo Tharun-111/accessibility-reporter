@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240">
+  <rect width="640" height="240" fill="#edf6f1"/>
+  <path fill="#d7dce3" d="M0 204h640v36H0z"/>
+  <rect x="144" y="85" width="240" height="119" rx="6" fill="#427d64"/>
+  <path fill="#235844" d="m126 87 30-40h218l31 40z"/>
+  <path fill="#fcf5dc" d="M146 84h241v15H146z"/>
+  <path fill="#e8f0dd" d="M171 110h184v58H171z"/>
+  <rect x="444" y="117" width="106" height="48" rx="5" fill="#333f50"/>
+  <rect x="493" y="164" width="8" height="40" fill="#333f50"/>
+  <text x="497" y="138" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff">CANAL STREET</text>
+  <text x="497" y="156" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">ENTRANCE</text>
+</svg>
