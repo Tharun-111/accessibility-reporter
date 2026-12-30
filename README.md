@@ -1,5 +1,7 @@
 # AccessReport
 
+**[View the live example report](https://tharun-accessreport.onrender.com/)**. It is a generated static demonstration; use the local CLI for your own HTML. This is not accessibility certification.
+
 Catch common accessibility problems in HTML before shipping. AccessReport turns one local file into a line-numbered checklist, a JSON result for CI, or a shareable offline HTML report. No installation, browser engine, uploads, or network access is required.
 
 ## Try it
